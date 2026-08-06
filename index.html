@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE 7 SIGNALS — a free guide from Vera Notices</title>
+<meta name="description" content="Seven situations where your body noticed something before you did — and what published safety guidance actually says to do. Free 14-page guide.">
+<meta property="og:title" content="THE 7 SIGNALS — free guide">
+<meta property="og:description" content="Seven moments your body flagged before your mind did. Sourced from Uber, Airbnb, the FTC, NCMEC and police guidance.">
+<meta property="og:image" content="cover.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.png">
+<style>
+  :root{
+    --bg:#F7F4EC;
+    --ink:#1A1A1A;
+    --panel:#EDE7DA;
+    --rust:#A63D2E;
+    --muted:#6b6459;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:Georgia,"Iowan Old Style","Times New Roman",serif;
+    font-size:18px;
+    line-height:1.55;
+    padding:0 20px;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:56px 0 72px}
+
+  .brand{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:13px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:44px;
+  }
+  .brand b{color:var(--ink);font-weight:600}
+  .dot{color:var(--rust)}
+
+  h1{
+    font-size:clamp(30px,7vw,42px);
+    line-height:1.15;font-weight:400;letter-spacing:-.01em;
+    margin-bottom:18px;
+  }
+  h1 em{font-style:normal;color:var(--rust)}
+
+  .lede{font-size:20px;color:#2e2b26;margin-bottom:34px}
+
+  .cover{
+    display:block;width:100%;max-width:340px;margin:0 0 34px;
+    border:1px solid rgba(26,26,26,.12);
+  }
+
+  .kicker{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--rust);margin-bottom:14px;
+  }
+
+  ul{list-style:none;margin:0 0 34px}
+  li{position:relative;padding-left:26px;margin-bottom:12px}
+  li::before{
+    content:"";position:absolute;left:0;top:.62em;
+    width:9px;height:9px;border-radius:50%;background:var(--rust);
+  }
+
+  /* ── форма ── */
+  .form-card{
+    background:var(--panel);
+    padding:30px 26px;
+    margin:0 0 34px;
+  }
+  .form-card p{font-size:16px;color:#3a352e;margin-bottom:18px}
+  form{display:flex;flex-direction:column;gap:12px}
+  input[type=email]{
+    font-family:inherit;font-size:17px;
+    padding:15px 16px;
+    border:1px solid rgba(26,26,26,.28);
+    background:#fff;color:var(--ink);
+    border-radius:2px;width:100%;
+  }
+  input[type=email]:focus{outline:2px solid var(--rust);outline-offset:-2px;border-color:transparent}
+  button{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:15px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+    padding:16px 20px;border:0;border-radius:2px;
+    background:var(--rust);color:#fff;cursor:pointer;width:100%;
+  }
+  button:hover{background:#8d3226}
+  .fineprint{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:13px;line-height:1.5;color:var(--muted);margin-top:4px;
+  }
+  /* honeypot — ловушка для ботов, человеку не видна */
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+  .divider{height:1px;background:rgba(26,26,26,.14);margin:40px 0}
+
+  /* ── блок продукта: тихий, не конкурирует с формой ── */
+  .offer{border:1px solid rgba(26,26,26,.18);padding:26px 24px;margin:0 0 34px}
+  .offer h2{
+    font-size:22px;font-weight:400;letter-spacing:-.01em;margin-bottom:10px;
+  }
+  .offer p{font-size:16px;color:#3a352e;margin-bottom:16px}
+  .offer .price{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+    margin-bottom:18px;
+  }
+  .offer a{
+    display:inline-block;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+    padding:13px 22px;border:1px solid var(--rust);border-radius:2px;
+    color:var(--rust);text-decoration:none;
+  }
+  .offer a:hover{background:var(--rust);color:#fff}
+
+  .note{font-size:16px;color:#3a352e;margin-bottom:20px}
+  .note strong{font-weight:600}
+
+  .sources{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:14px;line-height:1.6;color:var(--muted);
+  }
+
+  footer{
+    margin-top:48px;padding-top:24px;border-top:1px solid rgba(26,26,26,.14);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:13px;line-height:1.7;color:var(--muted);
+  }
+  footer a{color:var(--muted)}
+  .ai-tag{display:block;margin-top:10px}
+
+  @media (max-width:480px){
+    .wrap{padding:40px 0 56px}
+    body{font-size:17px}
+    .lede{font-size:18px}
+    .form-card{padding:24px 20px;margin-left:-20px;margin-right:-20px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand">Vera <b>Notices</b><span class="dot">.</span></div>
+
+  <h1>Seven times your body knew<br><em>before you did.</em></h1>
+
+  <p class="lede">
+    A free 14-page guide to the moments women notice and then talk themselves out of —
+    and what published safety guidance actually says to do about them.
+  </p>
+
+  <img class="cover" src="cover.png" alt="Cover of THE 7 SIGNALS guide">
+
+  <div class="kicker">What's inside</div>
+  <ul>
+    <li>Three questions that separate anxiety from an actual signal</li>
+    <li>Seven situations, one page each: what happened, what the body caught, what the official guidance says, what to do today</li>
+    <li>A one-page reference sheet built to be screenshotted and sent to someone</li>
+    <li>Every figure attributed by name — Uber, Airbnb, the FTC, NCMEC, police departments</li>
+  </ul>
+
+  <div class="form-card">
+    <p><strong>Send it to me.</strong> The PDF arrives in your inbox within a minute.</p>
+
+    <!-- MailerLite, группа «7 signals». Подключено 6 авг 2026.
+         ml-submit и anticsrf — служебные поля MailerLite, без них
+         эндпоинт отклоняет отправку. Не удалять. -->
+    <form id="signup" action="https://assets.mailerlite.com/jsonp/2559895/forms/195052860482782227/subscribe" method="post" target="_blank">
+      <label class="hp" aria-hidden="true">
+        Leave this empty <input type="text" name="b_hp" tabindex="-1" autocomplete="off">
+      </label>
+      <input type="email" name="fields[email]" placeholder="your@email.com" required autocomplete="email">
+      <input type="hidden" name="ml-submit" value="1">
+      <input type="hidden" name="anticsrf" value="true">
+      <button type="submit">Send me the guide</button>
+      <p class="fineprint">
+        One email with the PDF, then a note when something worth reading comes up.
+        Unsubscribe in one click. No sharing your address with anyone.
+      </p>
+    </form>
+
+    <div id="signup-done" hidden>
+      <p><strong>Check your inbox.</strong></p>
+      <p class="fineprint">
+        One email is on its way with a confirmation link. Click it and the guide comes right over.
+        Nothing in two minutes? Look in Promotions or Spam — and if it landed there,
+        dragging it to your main inbox means the guide itself won't.
+      </p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="offer">
+    <h2>If you already know you want the long version</h2>
+    <p>
+      <strong>THE SIGNAL LIST</strong> is the full one — 69 pages, 20 signals instead of seven,
+      with the scripts, the anxiety-versus-signal table, the section on children, and a
+      first-24-hours protocol. Same sourcing, same plain language.
+    </p>
+    <p class="price">$9 · Instant PDF download</p>
+    <a href="https://veranotices.lemonsqueezy.com/checkout/buy/b96e7ff6-392a-4e51-bc98-c1b8589b8fdb">See what's inside</a>
+  </div>
+
+  <div class="divider"></div>
+
+  <p class="note">
+    <strong>What this guide is not.</strong> It covers sharp moments — a garage, a car, a phone call.
+    It does not cover what has already moved into the house. Page 13 says so plainly,
+    and lists the free 24/7 line to call if that is the situation you are in.
+  </p>
+
+  <p class="sources">
+    Sources named on page 14: Uber · Airbnb · Federal Trade Commission · National Center for Missing &amp; Exploited Children ·
+    City of Springfield (MO) Police · Florida Sheriffs Association
+  </p>
+
+  <footer>
+    Vera Notices — reading the signals your body sends before your mind catches up.
+    <span class="ai-tag">Illustrated with AI · Sourced from published research</span>
+    <span class="ai-tag">Educational information only. Not medical, legal or emergency advice.
+    In an emergency, call your local emergency number.</span>
+  </footer>
+
+</div>
+
+<script>
+/* Отправка без ухода со страницы.
+   Дефолт MailerLite открывает новую вкладку с голым JSON — это пугает людей
+   ровно в тот момент, когда они только что доверили адрес. Здесь форма
+   уходит фоном, а на её месте появляется «Check your inbox».
+   Если JS отключён, срабатывает обычный POST с target="_blank" — хуже,
+   но рабочее. */
+(function () {
+  var form = document.getElementById('signup');
+  var done = document.getElementById('signup-done');
+  if (!form || !window.fetch) return;
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    // honeypot: заполнен только ботом — молча показываем успех
+    var hp = form.querySelector('input[name="b_hp"]');
+    if (hp && hp.value) { form.hidden = true; done.hidden = false; return; }
+
+    var btn = form.querySelector('button[type="submit"]');
+    if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+
+    fetch(form.action, {
+      method: 'POST',
+      mode: 'no-cors',
+      body: new FormData(form)
+    }).then(show).catch(show);
+
+    function show() { form.hidden = true; done.hidden = false; }
+  });
+})();
+</script>
+</body>
+</html>
